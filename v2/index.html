@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="迟迟的个人主站 V2。探索迟迟 API、AI 创作工具与桌面应用，查看公开项目的源码、使用说明及上游来源。">
+    <meta name="description" content="迟迟的个人主站。使用迟迟 API 接入 AI 模型，通过 Dyfire 管理抖音续火任务，下载 Windows 桌面信息岛「岛仔」。">
     <meta name="theme-color" content="#08070c">
     <title>迟迟 CHICHI｜个人主站 · 东方新工坊</title>
     <link rel="preload" href="assets/brush.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="canonical" href="https://dh666i.github.io/v2/">
+    <meta property="og:description" content="迟迟的个人主站。使用迟迟 API 接入 AI 模型，通过 Dyfire 管理抖音续火任务，下载 Windows 桌面信息岛「岛仔」。">
     <meta property="og:title" content="迟迟出品 · 产品与公开项目">
     <meta property="og:image" content="https://dh666i.github.io/v2/assets/mi-landscape.webp">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d3392b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f3efe6' font-family='serif'%3E%E8%BF%9F%3C/text%3E%3C/svg%3E">
@@ -22,6 +23,7 @@
         })();
     </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../assets/work.css">
     <noscript><style>[data-reveal],.final-seal{opacity:1;transform:none}.acc-panel{grid-template-rows:1fr}.playground-grid,.filter-bar,.theme-toggle,.burger{display:none}.contact-pill{cursor:text}</style></noscript>
 </head>
 <body>
@@ -44,7 +46,8 @@
 
             <nav class="nav-links" aria-label="主导航">
                 <a href="#api">迟迟 API</a>
-                <a href="#projects">公开项目</a>
+                <a href="#projects">Dyfire 与岛仔</a>
+                <a href="#archive">其他作品</a>
                 <a href="#yuan">关于</a>
                 <a href="#faq">答疑</a>
                 <a href="#contact">联系</a>
@@ -70,9 +73,9 @@
     <div inert class="mobile-menu" id="mobile-menu" data-menu aria-hidden="true">
         <nav class="mobile-nav" aria-label="移动端导航">
             <a href="#api"><em>01</em><span>迟迟 API · PRODUCT</span></a>
-            <a href="#projects"><em>02</em><span>公开项目 · WORKS</span></a>
+            <a href="#projects"><em>02</em><span>Dyfire 与岛仔</span></a>
             <a href="#yuan"><em>03</em><span>关于迟迟 · ABOUT</span></a>
-            <a href="#faq"><em>04</em><span>关于四问 · FAQ</span></a>
+            <a href="#faq"><em>04</em><span>使用答疑 · FAQ</span></a>
             <a href="#contact"><em>05</em><span>保持联系 · CONTACT</span></a>
         </nav>
         <div class="mobile-foot">
@@ -97,7 +100,7 @@
                 </h1>
 
                 <p class="hero-sub" data-enter style="--d: 0.28s">
-                    从一个 AI 接口，到自己的图像、音乐与桌面工具。<br>我是迟迟，这是我的作品集。
+                    我是迟迟。我维护迟迟 API、抖音续火控制台 Dyfire，<br>以及 Windows 桌面信息岛「岛仔」。
                 </p>
 
                 <div class="hero-cta" data-enter style="--d: 0.36s">
@@ -106,7 +109,7 @@
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
                     </a>
                     <a class="btn secondary" href="#projects">
-                        <span>浏览作品 ↓</span>
+                        <span>查看 Dyfire 和岛仔 ↓</span>
                     </a>
                 </div>
 
@@ -116,20 +119,16 @@
 
 
 
-        <!-- 第二章：品（迟迟 API 交互式产品展台） -->
-        <section class="api-section" id="api" aria-labelledby="api-title">
-            <div class="container">
-                <header class="section-head" data-reveal>
-                    <p class="eyebrow"><span>首作</span><small>CHICHI API</small></p>
-                    <div class="section-head-row">
-                        <h2 class="section-title" id="api-title">迟迟 API</h2>
-                        <p class="section-desc">
-                            在客户端接入 GPT、Claude、Gemini 与 Grok。选择模型系列，查看请求写法和本地模拟的响应。
-                        </p>
+        <section class="gateway-section" id="api" aria-labelledby="api-title">
+            <div class="work-inner">
+                    <div class="gateway-heading">
+                        <div><h2 class="work-title" id="api-title">迟迟 API</h2>
+                            <p>用一个 API 地址把 GPT、Claude、Gemini 或 Grok 接入你的应用。</p></div>
+                        <div class="work-actions"><a href="https://chichiapi.cn/" class="work-action">进入官网 ↗</a><a href="https://docs.qq.com/aio/DRkVRSVJIV1B6ZXJq">使用教程 ↗</a></div>
                     </div>
-                </header>
-
-                <div class="playground-grid" data-reveal>
+                <details class="gateway-samples" id="api-samples">
+                    <summary>查看接入示例<span aria-hidden="true">＋</span></summary>
+                <div class="playground-grid">
                     <!-- 左侧：模型矩阵选择器 -->
                     <div class="model-panel">
                         <div class="panel-label">选择模型系列，查看调用示例</div>
@@ -171,10 +170,6 @@
                             </button>
                         </div>
 
-                        <div class="api-foot-actions">
-                            <a class="btn primary sm" href="https://chichiapi.cn" target="_blank" rel="noopener noreferrer">前往 chichiapi.cn ↗</a>
-                            <a class="btn ghost sm" href="https://docs.qq.com/aio/DRkVRSVJIV1B6ZXJq" target="_blank" rel="noopener noreferrer">阅读使用教程 ↗</a>
-                        </div>
                         <p class="api-footnote">将示例里的模型 ID 换成你在产品站选择的型号，并设置 CHICHI_API_KEY 环境变量。</p>
                     </div>
 
@@ -202,7 +197,7 @@
                             <div class="output-head">
                                 <span class="output-badge">
                                     <i class="pulse-dot" aria-hidden="true"></i>
-                                    <span data-output-model>gpt-4o</span> · 响应预览
+                                    <span data-output-model>GPT</span> · 响应预览
                                 </span>
                                 <button class="run-btn" type="button" data-run-demo>
                                     <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
@@ -215,204 +210,73 @@
                         </div>
                     </div>
                 </div>
+                    <noscript><p><a href="https://docs.qq.com/aio/DRkVRSVJIV1B6ZXJq">阅读迟迟 API 使用教程</a></p></noscript>
+                </details>
             </div>
         </section>
 
-        <!-- 第三章：集（带微型动态 UI 预览的公开项目画廊） -->
-        <section class="projects-section" id="projects" aria-labelledby="projects-title">
-            <div class="container">
-                <header class="section-head" data-reveal>
-                    <p class="eyebrow"><span>作品目录</span><small>PUBLIC REPOSITORIES</small></p>
-                    <div class="section-head-row projects-head-row">
-                        <h2 class="section-title" id="projects-title">公开项目</h2>
-                        <div class="filter-bar" role="group" aria-label="按类别筛选项目">
-                            <button class="filter-pill is-active" type="button" aria-pressed="true" data-filter="all">全部 <em>6</em></button>
-                            <button class="filter-pill" type="button" aria-pressed="false" data-filter="ai">AI 工具 <em>2</em></button>
-                            <button class="filter-pill" type="button" aria-pressed="false" data-filter="desktop">桌面应用 <em>2</em></button>
-                            <button class="filter-pill" type="button" aria-pressed="false" data-filter="web">Web &amp; 设计 <em>2</em></button>
-                        </div>
-                    </div>
-                </header>
-
-                <div class="project-grid" data-project-grid>
-                    <!-- 1. ImageBot -->
-                    <article class="proj-card proj-wide" id="proj-imagebot" data-category="ai" data-reveal data-spotlight>
-                        <div class="proj-preview preview-imagebot" aria-hidden="true">
-                            <div class="mock-window">
-                                <div class="mock-canvas">
-                                    <span class="mock-tag">参考图已载入</span>
-                                </div>
-                                <div class="mock-prompt">
-                                    <span class="mock-prompt-text">水墨丹青风格，山间薄雾与朱砂印章…</span>
-                                    <span class="mock-gen-btn">生成</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">Windows · 图像创作</span>
-                                <span class="origin-badge is-original">原创</span>
-                            </div>
-                            <h3>ImageBot</h3>
-                            <p>在 Windows 上用文字生成图片，或拖入参考图继续修改。默认接入迟迟 API，所有生成记录保存在本机。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/imageBot" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a class="link-accent" href="https://github.com/dh666i/imageBot/releases/latest" target="_blank" rel="noopener noreferrer">下载 Windows 版 ↗</a>
-                            </div>
-                        </div>
+        <section class="work-section" id="projects" aria-labelledby="projects-title">
+            <div class="work-inner">
+                <h2 class="work-title" id="projects-title">正在维护的产品</h2>
+                <div class="work-pair">
+                    <article class="work-product" id="proj-dyfire">
+                        <header class="work-heading">
+                            <img src="../assets/dyfire-mark.svg" alt="" width="38" height="38">
+                            <div><p>Web 应用</p><h3>Dyfire</h3></div>
+                        </header>
+                        <p class="work-desc">为抖音好友安排续火任务。在控制台查看每次执行的时间、结果和失败原因。</p>
+                        <figure class="work-visual run-record">
+                            <figcaption><strong>执行记录</strong><small>示例</small></figcaption>
+                            <ol><li><time>08:30</time><span>按计划开始续火</span><b>已开始</b></li>
+                                <li><time>08:31</time><span>本次任务结束</span><b>已完成</b></li></ol>
+                        </figure>
+                        <div class="work-actions"><a class="work-action" href="https://dyfire.cn/">打开控制台 ↗</a><a href="https://github.com/dh666i/dyfire" aria-label="Dyfire 源码">查看源码 ↗</a></div>
                     </article>
-
-                    <!-- 2. Daozai -->
-                    <article class="proj-card" id="proj-daozai" data-category="desktop" data-reveal data-spotlight>
-                        <div class="proj-preview preview-brimdeck" aria-hidden="true">
-                            <div class="mock-screen-top">
-                                <div class="dynamic-island">
-                                    <div class="island-compact">
-                                        <span class="island-dot"></span>
-                                        <span>岛仔 · 音乐</span>
-                                        <span class="island-wave"><i></i><i></i><i></i></span>
-                                    </div>
-                                    <div class="island-expand">
-                                        <div class="island-row">
-                                            <span>屏幕录制</span>
-                                            <b>00:24</b>
-                                        </div>
-                                        <div class="island-bar"><i style="width: 68%"></i></div>
-                                        <div class="island-row muted">
-                                            <span>正在播放 · 夜曲</span>
-                                            <span>剪贴板</span>
-                                        </div>
-                                    </div>
+                    <article class="work-product" id="proj-daozai">
+                        <header class="work-heading">
+                            <img src="../assets/daozai-logo.webp" alt="" width="38" height="38">
+                            <div><p>Windows 10 / 11</p><h3>岛仔 <span>Daozai</span></h3></div>
+                        </header>
+                        <p class="work-desc">鼠标移到屏幕边缘，就能取回刚复制的图片。录屏、截图提字、音乐和日程也在岛上。</p>
+                        <figure class="work-visual shelf-demo" data-shelf-demo>
+                            <div class="shelf-stage" aria-hidden="true">
+                                <div class="shelf-compact"></div>
+                                <div class="shelf-window">
+                                    <div class="shelf-tabs"><span>置物架</span><strong>剪贴板</strong></div>
+                                    <div class="shelf-item"><img src="assets/mi-landscape.webp" loading="lazy" alt="" width="54" height="34"><span>山水图册.webp</span><b class="shelf-result">已再次复制</b></div>
                                 </div>
-                                <span class="hover-cue">桌面信息岛</span>
+                                <svg class="shelf-pointer" viewBox="0 0 24 24"><use href="../assets/work-icons.svg#pointer"/></svg>
                             </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">Windows · 桌面工具</span>
-                                <span class="origin-badge is-fork">独立维护</span>
-                            </div>
-                            <h3>岛仔 Daozai</h3>
-                            <p>把录屏、截图 OCR、图片剪贴板、音乐与日程收进 Windows 屏幕边缘的信息岛。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/daozai" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a href="https://github.com/dh666i/daozai/releases/latest" target="_blank" rel="noopener noreferrer">下载岛仔 ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 3. Mineradio -->
-                    <article class="proj-card" id="proj-mineradio" data-category="desktop" data-reveal data-spotlight>
-                        <div class="proj-preview preview-mineradio" aria-hidden="true">
-                            <div class="mock-radio">
-                                <div class="radio-disc"><span></span></div>
-                                <div class="radio-info">
-                                    <span class="radio-weather">☁ 阵雨电台 · 98.6 FM</span>
-                                    <span class="radio-lyric">听雨声落在窗台边缘</span>
-                                    <div class="radio-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">Electron · 音乐播放</span>
-                                <span class="origin-badge is-fork">基于原作维护</span>
-                            </div>
-                            <h3>Mineradio</h3>
-                            <p>把天气电台、歌词舞台和粒子视觉放进桌面播放器。基于 XxHuberrr 的原作持续开发。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/Mineradio" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a href="https://github.com/XxHuberrr/Mineradio" target="_blank" rel="noopener noreferrer">上游项目 ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 4. AIcoversong -->
-                    <article class="proj-card" id="proj-aicoversong" data-category="ai" data-reveal data-spotlight>
-                        <div class="proj-preview preview-coversong" aria-hidden="true">
-                            <div class="mock-stems">
-                                <div class="stem-row">
-                                    <span>人声</span>
-                                    <div class="stem-wave vocal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                                </div>
-                                <div class="stem-row">
-                                    <span>伴奏</span>
-                                    <div class="stem-wave inst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">Windows · 音色转换</span>
-                                <span class="origin-badge is-original">原创</span>
-                            </div>
-                            <h3>AIcoversong</h3>
-                            <p>录下自己的声音，在本机训练音色，再完成歌曲分离、声音转换和混音试听。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/AIcoversong" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a class="link-accent" href="https://github.com/dh666i/AIcoversong/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer">安装指南 ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 5. Dyfire -->
-                    <article class="proj-card" id="proj-dyfire" data-category="web" data-reveal data-spotlight>
-                        <div class="proj-preview preview-dyfire" aria-hidden="true">
-                            <div class="mock-console">
-                                <div class="console-row">
-                                    <i class="c-dot ok"></i>
-                                    <span>08:00 定时续火任务</span>
-                                    <em>已执行</em>
-                                </div>
-                                <div class="console-row">
-                                    <i class="c-dot live"></i>
-                                    <span>同步好友列表 (24)</span>
-                                    <em>运行中</em>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">Web · 任务管理</span>
-                                <span class="origin-badge is-original">原创</span>
-                            </div>
-                            <h3>Dyfire</h3>
-                            <p>绑定抖音账号、同步好友并安排续火任务。控制台提供执行记录，也支持自行部署。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/dyfire" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a class="link-accent" href="https://dyfire.cn/" target="_blank" rel="noopener noreferrer">打开控制台 ↗</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 6. 迟迟个人主站 -->
-                    <article class="proj-card proj-wide" id="proj-site" data-category="web" data-reveal data-spotlight>
-                        <div class="proj-preview preview-site" aria-hidden="true">
-                            <div class="mock-atelier">
-                                <span class="atelier-seal">迟</span>
-                                <div class="atelier-swatches">
-                                    <span style="background: #08070c" title="墨夜"></span>
-                                    <span style="background: #f4efe6" title="宣纸"></span>
-                                    <span style="background: #d93b2b" title="朱砂"></span>
-                                    <span style="background: #c99449" title="暗金"></span>
-                                </div>
-                                <span class="atelier-spec">WebGL · 墨夜/宣纸 · Zero-Deps</span>
-                            </div>
-                        </div>
-                        <div class="proj-body">
-                            <div class="proj-meta">
-                                <span class="proj-platform">WebGL · 交互设计</span>
-                                <span class="origin-badge is-original">原创</span>
-                            </div>
-                            <h3>迟迟个人主站</h3>
-                            <p>你正在浏览的这个网站。零前端构建依赖，原生 JavaScript 驱动水墨流体、双主题视觉系统与交互展台。</p>
-                            <div class="proj-links">
-                                <a href="https://github.com/dh666i/dh666i.github.io" target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
-                                <a href="../index.html">对比原版 V1 ↗</a>
-                            </div>
-                        </div>
+                            <figcaption><span data-shelf-caption>剪贴板取图演示</span><button type="button" class="shelf-play" data-shelf-play aria-label="播放岛仔取图演示" title="播放取图演示" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/work-icons.svg#play"/></svg><span>播放</span></button></figcaption>
+                        </figure>
+                        <div class="work-actions"><a class="work-action" href="https://github.com/dh666i/daozai/releases/latest">下载 Windows 版 ↓</a><a href="https://github.com/dh666i/daozai" aria-label="岛仔 Daozai 源码">查看源码 ↗</a></div>
                     </article>
                 </div>
+            </div>
+        </section>
+
+        <section class="work-archive" id="archive" aria-labelledby="archive-title">
+            <div class="work-inner">
+                <header class="archive-head"><h2 id="archive-title">其他作品</h2>
+                    <label class="archive-filter" hidden>类别 <select data-archive-filter><option value="all">全部作品</option><option value="ai">AI 工具</option><option value="desktop">桌面应用</option><option value="web">网站</option></select></label></header>
+                <ul class="archive-list">
+                    <li id="proj-mineradio" data-category="desktop">
+                        <h3>Mineradio</h3><p>桌面音乐播放器，支持天气电台、歌词和粒子舞台。</p>
+                        <div><a href="https://github.com/dh666i/Mineradio" aria-label="Mineradio 源码">源码 ↗</a><a href="https://github.com/XxHuberrr/Mineradio">上游项目 ↗</a></div>
+                    </li>
+                    <li id="proj-aicoversong" data-category="ai">
+                        <h3>AIcoversong</h3><p>用自己的录音训练音色，在本机完成翻唱与混音。</p>
+                        <div><a href="https://github.com/dh666i/AIcoversong" aria-label="AIcoversong 源码">源码 ↗</a><a href="https://github.com/dh666i/AIcoversong/blob/main/docs/INSTALL.md">安装指南 ↗</a></div>
+                    </li>
+                    <li id="proj-imagebot" data-category="ai">
+                        <h3>ImageBot</h3><p>Windows 图片生成与编辑工具。早期作品，目前较少更新。</p>
+                        <div><a href="https://github.com/dh666i/imageBot" aria-label="ImageBot 源码">源码 ↗</a><a href="https://github.com/dh666i/imageBot/releases">历史版本 ↗</a></div>
+                    </li>
+                    <li id="proj-site" data-category="web">
+                        <h3>迟迟个人主站</h3><p>这个网站的源码，包含流体和山水两个版本。</p>
+                        <div><a href="https://github.com/dh666i/dh666i.github.io" aria-label="迟迟个人主站 源码">源码 ↗</a></div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -420,7 +284,7 @@
         <section class="manifesto-section" id="yuan" aria-labelledby="manifesto-text">
             <div class="container">
                 <p class="eyebrow" data-reveal><span>关于迟迟</span><small>ORIGIN</small></p>
-                <p class="manifesto-text" id="manifesto-text" data-manifesto-text>我叫<em class="hl">迟迟</em>。ImageBot 用来画图，AIcoversong 用来唱歌，岛仔放在桌面。做完以后，我把它们的<em class="hl">源码</em>也留在这里。</p>
+                <p class="manifesto-text" id="manifesto-text" data-manifesto-text>我叫<em class="hl">迟迟</em>。我做<em class="hl">迟迟 API</em>，让开发者把模型接进自己的应用。Dyfire 和岛仔则分别解决任务调度与<em class="hl">桌面</em>操作里的小事。</p>
                 <div class="manifesto-meta" data-reveal>
                     <span>保持好奇，认真造物</span>
                     <i aria-hidden="true"></i>
@@ -434,7 +298,7 @@
             <div class="container">
                 <header class="section-head" data-reveal>
                     <p class="eyebrow"><span>04 · 答</span><small>GOOD TO KNOW</small></p>
-                    <h2 class="section-title" id="faq-title">关于迟迟，四问。</h2>
+                    <h2 class="section-title" id="faq-title">常见问题</h2>
                 </header>
 
                 <div class="accordion" data-accordion>
@@ -573,5 +437,6 @@
     </dialog>
 
     <script src="script.js"></script>
+    <script src="../assets/showcase.js"></script>
 </body>
 </html>

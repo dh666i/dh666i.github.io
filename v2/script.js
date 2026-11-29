@@ -181,10 +181,16 @@ function initPlayground() {
     const copyBtn = document.querySelector('[data-copy-code]');
     const copyText = document.querySelector('[data-copy-code-text]');
     const runBtn = document.querySelector('[data-run-demo]');
+    const samples = document.querySelector('#api-samples');
     const outputModel = document.querySelector('[data-output-model]');
     const outputBody = document.querySelector('[data-output-body]');
 
     if (!codeView) return;
+    const openLinkedSample = () => {
+        if (location.hash === '#api-samples') samples.open = true;
+    };
+    openLinkedSample();
+    window.addEventListener('hashchange', openLinkedSample);
 
     const models = {
         gpt: {
@@ -346,24 +352,26 @@ for await (const part of stream) {
 /* ---------- 5. 公开项目分类筛选 & 聚光灯边框 ---------- */
 
 function initProjects() {
-    const filterBtns = document.querySelectorAll('[data-filter]');
-    const cards = document.querySelectorAll('.proj-card');
-
-    filterBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-            const cat = btn.dataset.filter;
-            document.querySelector('[data-project-grid]').toggleAttribute('data-filtered', cat !== 'all');
-            filterBtns.forEach((b) => {
-                const active = b === btn;
-                b.classList.toggle('is-active', active);
-                b.setAttribute('aria-pressed', String(active));
-            });
-            cards.forEach((card) => {
-                const match = cat === 'all' || card.dataset.category === cat;
-                card.classList.toggle('is-hidden', !match);
-            });
+    const filter = document.querySelector('[data-archive-filter]');
+    const rows = document.querySelectorAll('.archive-list [data-category]');
+    const applyFilter = () => {
+        rows.forEach(row => {
+            row.hidden = filter.value !== 'all' && row.dataset.category !== filter.value;
         });
-    });
+    };
+    filter.closest('label').hidden = false;
+    filter.addEventListener('change', applyFilter);
+    applyFilter();
+    const revealLinkedRow = () => {
+        const row = document.getElementById(location.hash.slice(1));
+        if (row?.matches('.archive-list li[hidden]')) {
+            filter.value = 'all';
+            applyFilter();
+            row.scrollIntoView({ block: 'start' });
+        }
+    };
+    revealLinkedRow();
+    window.addEventListener('hashchange', revealLinkedRow);
 
     // 聚光灯微光追踪（替代沉重的 3D 倾斜与自定义光标）
     if (!reduceMotion && !window.matchMedia('(hover: none)').matches) {
