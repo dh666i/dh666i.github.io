@@ -1,4 +1,4 @@
-/* Shared product catalogue for both editions. */
+/* Product catalogue */
 .work-inner {
     width: min(var(--max), 100%);
     margin-inline: auto;

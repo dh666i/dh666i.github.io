@@ -1,8 +1,8 @@
 # 迟迟 CHICHI · 个人主站
 
-[使用迟迟 API](https://chichiapi.cn/) · [访问主站](https://dh666i.github.io/) · [山水版](https://dh666i.github.io/v2/)
+[访问主站](https://dh666i.github.io/) · [使用迟迟 API](https://chichiapi.cn/)
 
-我是迟迟。目前主要维护迟迟 API、Dyfire 和岛仔。这个仓库是我的个人主站，包含流体版和山水版两个入口。
+我是迟迟。目前主要维护迟迟 API、Dyfire 和岛仔。这个仓库是我的个人主站。
 
 ## 主要产品
 
@@ -31,13 +31,13 @@
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-打开 <http://127.0.0.1:8000/> 或 <http://127.0.0.1:8000/v2/>。两版均为静态 HTML、CSS 和 JavaScript，支持单列手机排版和减少动态效果设置。
+打开 <http://127.0.0.1:8000/>。主站使用静态 HTML、CSS 和 JavaScript，支持单列手机排版和减少动态效果设置。
 
 ## 内容维护与发布
 
 - [index.html](index.html) 包含产品入口、项目卡片和搜索及分享摘要。目录以静态 HTML 呈现，离线或 GitHub API 限流时也可阅读。
-- 两版在各自的 HTML 中维护产品与作品目录，共用 [产品样式](assets/work.css) 与 [置物架演示](assets/showcase.js)。置物架演示中的图片来自山水版的馆藏底图，任务时间和执行记录均为示例。
-- 新增或更名项目时，请同步更新两版的 `#projects` 或 `#archive` 和上表，核对署名及使用入口。
+- [site.css](site.css) 和 [site.js](site.js) 负责页面布局、主题和交互。产品区使用 [产品样式](assets/work.css) 与 [置物架演示](assets/showcase.js)。
+- 新增或更名项目时，请同步更新首页的 `#projects` 或 `#archive` 和上表，核对署名及使用入口。
 - GitHub Pages 从 `main` 分支的根目录发布。[.nojekyll](.nojekyll) 让 Pages 直接托管静态文件。
 
 图标使用 [Lucide](assets/lucide-LICENSE)。Dyfire 标识来自[项目素材](https://github.com/dh666i/dyfire/tree/main/spark_console/static)，岛仔标识与收起态截图来自[岛仔仓库](https://github.com/dh666i/daozai)。山水图出自[克利夫兰艺术博物馆藏查士标《四季山水图册》](https://www.clevelandart.org/art/1955.37.8)。

@@ -1,5 +1,5 @@
 /* ==========================================================
-   迟迟 CHICHI V2 · 东方新工坊交互与水墨流体引擎
+   迟迟 CHICHI · 东方新工坊交互与水墨流体引擎
    ========================================================== */
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -41,6 +41,15 @@ function initTheme() {
 /* ---------- 2. 页头、移动端菜单、导航高亮与滚动进度 ---------- */
 
 function initNavigation() {
+    // Keep previously shared section bookmarks on the main domain usable.
+    const oldSections = { '#liu': '#api', '#guan': '#faq', '#yin': '#contact', '#yan': '#projects' };
+    const followOldBookmark = () => {
+        const target = oldSections[location.hash];
+        if (target) location.replace(target);
+    };
+    followOldBookmark();
+    window.addEventListener('hashchange', followOldBookmark);
+
     const header = document.querySelector('[data-header]');
     const progressBar = document.querySelector('[data-progress]');
     const burger = document.querySelector('.burger');

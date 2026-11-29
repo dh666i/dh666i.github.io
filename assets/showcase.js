@@ -1,4 +1,4 @@
-// Replay the shelf interaction with sample content on either edition of the site.
+// Replay the shelf interaction with sample content.
 document.querySelectorAll('[data-shelf-demo]').forEach((demo) => {
     const button = demo.querySelector('[data-shelf-play]');
     const caption = demo.querySelector('[data-shelf-caption]');
